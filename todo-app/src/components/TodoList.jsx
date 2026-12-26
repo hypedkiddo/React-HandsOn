@@ -1,0 +1,15 @@
+import React from 'react'
+
+export default function TodoList({todos}) {
+  
+        {/* //So whenever there is Javascript in React use {} */}
+        {/* The key helps React identify elements across renders so it can reconcile changes efficiently and correctly */}
+
+       return (
+    <div>
+      {todos.map((todo) => (
+        <h3 key={todo.id}>{todo.title}</h3>
+      ))}
+    </div>
+  );
+}
